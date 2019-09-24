@@ -29,4 +29,4 @@ TargetSite:
 Mono.Cecil.MethodReference GetMethodReference(Mono.Cecil.TypeReference, System.Func`2[Mono.Cecil.MethodDefinition,System.Boolean])
 ```
 
-This happens when the weavers can't find the system dictionary type. Fix by ???
+This happens when the weavers can't find the system dictionary type. Fix by opening in Visual Studio. It may not compile in Visual Studio, but switching back to Rider seems to fix it.
